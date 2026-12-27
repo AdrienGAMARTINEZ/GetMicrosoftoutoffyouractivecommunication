@@ -21,3 +21,9 @@ For me i had 13 less liens established after that while i had my browser and wif
 After trying netstat -ano without wifi connected and any browser to check the background connections, i had only 3 lines with a status as established which was my own pc for 2 lines and a Microsoft stuff HxOutlook 1 line.
 
   
+Second thing:
+Click on Windows + I
+Go in Confidentiality and Security then recommendations and offers desactivate the 5 things which were activated between "Autorize ..." and "Publicity identifier".
+
+Go back to Confidentiality and Security and go in Diagnostics and comments and deactivate "Send data  of facultatives diagnostics" then click on the button delete next to Delete diagnostics data.
+On the same page, you can set up the comment frequency to Never as well.
