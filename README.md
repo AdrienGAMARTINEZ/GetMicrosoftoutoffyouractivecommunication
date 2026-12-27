@@ -16,7 +16,8 @@ Change the 3 different failures to "Do nothing"
 Then click on Apply and then on OK.
 
 Then try again netstat -ano and you can see way less connections to other pcs.
-For me i had 27 lines ESTABLISHED and now i have 14 lines ESTABLISHED.
+For me i had 13 less liens established after that while i had my browser and wifi up so it could be a wrong number.
 
-I am still working on getting to know the rest to own who i am being connected with.
+After trying netstat -ano without wifi connected and any browser to check the background connections, i had only one line extablished which is a Microsoft stuff HxOutlook.
+
   
